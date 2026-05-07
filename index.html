@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Website</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color:white;
+      min-height:100vh;
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 10%;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      position:sticky;
+      top:0;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffd700;
+    }
+
+    .hero{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      text-align:center;
+      height:80vh;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:600px;
+      font-size:20px;
+      line-height:1.6;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      padding:15px 35px;
+      background:#ffd700;
+      color:black;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+      background:white;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap:30px;
+      padding:60px 10%;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.15);
+      padding:30px;
+      border-radius:20px;
+      backdrop-filter: blur(10px);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      background: rgba(255,255,255,0.25);
+    }
+
+    .card h2{
+      margin-bottom:15px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background: rgba(0,0,0,0.2);
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:40px;
+      }
+
+      nav{
+        display:none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">MySite</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Build Your Dream Website</h1>
+    <p>
+      Create beautiful, responsive, and modern websites using HTML and CSS.
+      Make your ideas stand out with stylish designs.
+    </p>
+
+    <a href="#" class="btn">Get Started</a>
+  </section>
+
+  <section class="cards">
+
+    <div class="card">
+      <h2>Modern Design</h2>
+      <p>Clean and professional layouts with smooth effects.</p>
+    </div>
+
+    <div class="card">
+      <h2>Responsive</h2>
+      <p>Looks great on desktop, tablet, and mobile devices.</p>
+    </div>
+
+    <div class="card">
+      <h2>Fast Performance</h2>
+      <p>Lightweight website with pure HTML and CSS.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 MySite | Designed with HTML & CSS
+  </footer>
+
+</body>
+</html>
